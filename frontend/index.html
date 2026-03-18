@@ -632,12 +632,9 @@
                 padding: 12px;
                 font-size: 14px;
             }
-
-   .container {
-    padding: 0;
+.container {
     width: 100%;
-    max-width: 480px;
-    margin: 0 auto;
+    padding: 0 12px;   /* ✅ gives side spacing */
 }
 
             header {
@@ -664,20 +661,15 @@
     justify-items: center;      /* ✅ ADD (center cards) */
 }
 
-            .card {
+.card {
     padding: 16px;
     border-radius: 16px;
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
 
-    width: 100%;                /* ✅ ADD */
-    max-width: 100px;           /* ✅ ADD (nice mobile width) */
-    margin: 0 auto;             /* ✅ ADD (center fix) */
+    width: 100%;
+    max-width: 100%;   /* ✅ FIXED */
+    margin: 0 auto;
 }
-            body {
-    display: flex;
-    justify-content: center;
-}
-
             .card h2 {
                 font-size: 1.4em;
                 margin-bottom: 16px;
