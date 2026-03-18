@@ -117,13 +117,12 @@
         }
 
         /* Main Grid */
-        .main-grid {
-            display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            gap: 24px;
-            margin-bottom: 32px;
-            align-items: start;
-        }
+       .main-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 24px;
+    width: 100%;
+}
 
         @media (max-width: 1024px) {
             .main-grid {
@@ -140,6 +139,7 @@
             transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
             border: 2px solid rgba(102, 187, 106, 0.1);
             backdrop-filter: blur(10px);
+            width: 100%;
         }
 
         .card:hover {
@@ -634,8 +634,11 @@
             }
 
             .container {
-                padding: 0;
-            }
+    padding: 0;
+    display: flex;              /* ✅ ADD */
+    flex-direction: column;     /* ✅ ADD */
+    align-items: center;        /* ✅ ADD (centers everything) */
+}
 
             header {
                 margin-bottom: 24px;
@@ -654,16 +657,22 @@
             }
 
             .main-grid {
-                grid-template-columns: 1fr;
-                gap: 16px;
-                margin-bottom: 20px;
-            }
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+    width: 100%;                /* ✅ ADD */
+    justify-items: center;      /* ✅ ADD (center cards) */
+}
 
             .card {
-                padding: 16px;
-                border-radius: 16px;
-                box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
-            }
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+
+    width: 100%;                /* ✅ ADD */
+    max-width: 500px;           /* ✅ ADD (nice mobile width) */
+    margin: 0 auto;             /* ✅ ADD (center fix) */
+}
 
             .card h2 {
                 font-size: 1.4em;
