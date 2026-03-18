@@ -670,8 +670,12 @@
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
 
     width: 100%;                /* ✅ ADD */
-    max-width: 500px;           /* ✅ ADD (nice mobile width) */
+    max-width: 100px;           /* ✅ ADD (nice mobile width) */
     margin: 0 auto;             /* ✅ ADD (center fix) */
+}
+            body {
+    display: flex;
+    justify-content: center;
 }
 
             .card h2 {
@@ -683,7 +687,7 @@
             .card h2 i {
                 font-size: 1.2em;
             }
-
+            
             .upload-area {
                 padding: 32px 16px;
                 border-radius: 16px;
