@@ -3,7 +3,6 @@
 ## Introduction
 
 
-## Introduction
 
 
 Crop-identification is a web application that empowers users to identify various crops effortlessly using either images or input data. The application features a sleek, modern frontend built with **HTML** and **JavaScript**, and a robust backend developed in **Python**. This tool is ideal for farmers, agronomists, researchers, and anyone interested in crop science and agriculture.
